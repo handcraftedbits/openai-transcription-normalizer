@@ -1,0 +1,9 @@
+{
+  "name": "openai-transcription-normalizer",
+  "private": true,
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "version": "1.0.0",
+  "type": "module"
+}
